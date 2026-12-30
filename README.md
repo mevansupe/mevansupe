@@ -15,7 +15,7 @@ Building scalable software, reliable backend systems and practical automation th
 
 ## 👨‍💻 About Me
 
-I'm a Senior Software Engineer with 5+ years of experience building backend applications, APIs and distributed systems.
+I'm a Senior Software Engineer with 7+ years of experience building backend applications, APIs and distributed systems.
 
 - 💻 Working on backend services, cloud-based applications and system architecture.
 - ⚙️ Experienced with microservices, event-driven systems and performance optimisation.
@@ -99,8 +99,7 @@ I'm a Senior Software Engineer with 5+ years of experience building backend appl
 ## 🤝 Connect
 
 - GitHub: [@mevansupe](https://github.com/mevansupe)
-- LinkedIn: [Add your LinkedIn profile URL](YOUR_LINKEDIN_URL)
-- Email: [Add your preferred public contact email](YOUR_EMAIL)
+- Email: [mevansupe@gmail.com](mevansupe@gmail.com)
 
 ---
 
